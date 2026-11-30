@@ -42,7 +42,7 @@ Python, SQL, FastAPI, PostgreSQL, Docker, Azure, LangChain and scikit-learn. Rea
 Postgres internals and data modelling, the maths underneath classical ML, and system design for data-heavy apps. I care less about certificates than about actually understanding how these things work.
 
 <p align="center">
-  <img src="assets/bookshelf.svg" width="100%" alt="On my nightstand: Designing Data-Intensive Applications by Martin Kleppmann, Hands-On Machine Learning by Aurélien Géron, The Ocean Would Paint Me Blue by Zoulfa Katouh, and More Days at the Morisaki Bookshop by Satoshi Yagisawa." />
+  <img src="assets/bookshelf.svg" alt="On my nightstand: Designing Data-Intensive Applications by Martin Kleppmann, Hands-On Machine Learning by Aurélien Géron, The Ocean Would Paint Me Blue by Zoulfa Katouh, and More Days at the Morisaki Bookshop by Satoshi Yagisawa." />
 </p>
 
 ### so far
